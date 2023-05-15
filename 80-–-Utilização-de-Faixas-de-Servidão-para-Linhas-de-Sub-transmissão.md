@@ -8,21 +8,37 @@
 
 ## 1.3 Dados do Solicitante 
 
-*Será adicionado ao json os dados do solicitante e o endereço de correspondência*
+*Iremos informar os dados do cliente, iniciando pelo endpoint (/api/parceironegocio/consultar/{documento}/{tipodocumento}) para validar o tipo de documento e se o mesmo está válido*
+
+![image](https://github.com/rfarisil/80-Utiliza-o-de-Faixas-de-Servid-o-para-Linhas-de-Sub-transmiss-o-/assets/124386955/9c08d1f9-c6af-442d-a918-950f9ff88c9a)
+
+*Posteriormente iremos verificar o cep no endpoint (api/internal/getendereco/{cep})*
+
+![image](https://github.com/rfarisil/80-Utiliza-o-de-Faixas-de-Servid-o-para-Linhas-de-Sub-transmiss-o-/assets/124386955/76427b91-a82c-426a-88e0-3b8e08c760a7)
+
+
 
 ##  1.4 Dados da interferência 
 
-*Será adicionado ao json os dados da interferência*
+*Iremos adicionar os dados da interferência ao json de validação de projeto*
 
 ##  1.5 SOLICITAC
 
-*Será mostrado uma tela de confirmação dos dados para o usuários, após a confirmação será realizado um post no endpoint ("/api/criarProjeto/validarprojeto")*
+*Nesse momento será apresentado a tela para confirmação do pedido que irá realizar posts nos endpoints: (/api/criarProjeto/validarprojeto)*
 
-![image](https://user-images.githubusercontent.com/124386955/218180294-bab3739a-3c17-41f5-8eef-60e05c7fca4a.png)
 
-*ao retornar status 200 será realizado um post no endpoint ("/api/criarprojeto")*
+![image](https://github.com/rfarisil/80-Utiliza-o-de-Faixas-de-Servid-o-para-Linhas-de-Sub-transmiss-o-/assets/124386955/e750158b-7364-4470-89ba-94fe79ced6bb)
 
-![image](https://user-images.githubusercontent.com/124386955/218180369-9e49e01e-5357-44c4-b2d7-3af08d95ac2f.png)
+
+*Depois iremos bater no endpoint (/api/criarprojeto)*
+
+![image](https://github.com/rfarisil/80-Utiliza-o-de-Faixas-de-Servid-o-para-Linhas-de-Sub-transmiss-o-/assets/124386955/9d7eb7a2-853a-4119-b55e-94eda2f0a211)
+
+*Após os anexos serem adicionados, devemos finalizar o projeto no endpoint (/api/finalizarprojeto?codigoProjeto={codigoProjeto})*
+
+
+![image](https://github.com/rfarisil/80-Utiliza-o-de-Faixas-de-Servid-o-para-Linhas-de-Sub-transmiss-o-/assets/124386955/dd6d1be6-3623-47e7-91fc-54d3deb8cfd9)
+
 
 
 ### Clique para Expandir Lista JSON
@@ -149,34 +165,6 @@
 
 </p>
 </details>
-
-*FALTA PRINT FINALIZAR PROJETO*
-
-*Posteriormente conferimos na tabela (xi_gera_solicitacao) para verificar se a solicitac foi criada*
-
-*FALTA PRINT SOLICITAC*
-
-
-
-##  2.0 Solicitação dos Dados da Linha 
-
-## 3.0 Análise da Interferência 
-
-## 3.1 Anexar Arquivos 
-
-## 4.0 Fiscalização da Interferência 
-  
-
-
-
-
-
-
-
-
-
-
-
 
 
 
